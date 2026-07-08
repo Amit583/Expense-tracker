@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maurya Finance | Next-Gen Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Vivid Colorful Background Orbs -->
+    <div class="background-decor">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Persistent Premium Sidebar Nav -->
+        <nav class="sidebar">
+            <div class="logo-section interactive-element">
+                <i class="fa-solid fa-bubble-gum main-logo-icon"></i>
+                <h2>Amit</h2>
+            </div>
+            <ul class="nav-links">
+                <li class="active interactive-element"><i class="fa-solid fa-chart-line"></i><span>Dashboard</span></li>
+                <li class="interactive-element"><i class="fa-solid fa-wallet"></i><span>Wallets</span></li>
+                <li class="interactive-element"><i class="fa-solid fa-piggy-bank"></i><span>Savings</span></li>
+                <li class="interactive-element"><i class="fa-solid fa-bullseye"></i><span>Goals</span></li>
+                <li class="interactive-element"><i class="fa-solid fa-gear"></i><span>Settings</span></li>
+            </ul>
+        </nav>
+
+        <!-- Long Scrolling Dashboard Body -->
+        <main class="scrollable-content">
+            <!-- Header Frame -->
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <h1>Amit Dashboard</h1>
+                    <p>Beautifully managing your finances, one byte at a time.</p>
+                </div>
+                <div class="profile-badge interactive-element">
+                    <img src="result_0.jpeg (2).png" alt="My Profile Photo">
+                </div>
+            </header>
+
+            <!-- Row 1: Core Summary Statistics -->
+            <section class="summary-grid">
+                <div class="card master-balance interactive-element">
+                    <h3>Net Dynamic Capital</h3>
+                    <h1 id="balance">₹0.00</h1>
+                    <span class="card-tag">Main Wallet Active</span>
+                </div>
+                <div class="card income-box interactive-element">
+                    <div class="box-head"><span>Inflow Streams</span><i class="fa-solid fa-arrow-trend-up"></i></div>
+                    <h2 id="income">+ ₹0.00</h2>
+                </div>
+                <div class="card expense-box interactive-element">
+                    <div class="box-head"><span>Outflow Streams</span><i class="fa-solid fa-arrow-trend-down"></i></div>
+                    <h2 id="expense">- ₹0.00</h2>
+                </div>
+            </section>
+
+            <!-- Row 2: Dynamic Core Workspace (Forms & Lists) -->
+            <section class="workspace-grid">
+                <!-- Transaction Insertion Panel -->
+                <div class="glass-panel interactive-element">
+                    <h3 class="panel-title"><i class="fa-solid fa-circle-plus"></i> Authorize Transaction</h3>
+                    <form id="transaction-form">
+                        <div class="input-field">
+                            <label>Transaction Label</label>
+                            <input type="text" id="text" placeholder="e.g., Apple iPad, Boba Tea, Salary..." required
+                                autocomplete="off">
+                        </div>
+                        <div class="input-field">
+                            <label>Capital Value (₹)</label>
+                            <input type="number" id="amount"
+                                placeholder="Negative (-) for cost, Positive (+) for earnings" required>
+                        </div>
+                        <button type="submit" class="btn-gradient-submit interactive-element">
+                            <span>Process Entry</span>
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Ledger History Log -->
+                <div class="glass-panel">
+                    <h3 class="panel-title"><i class="fa-solid fa-receipt"></i> Real-time Financial Ledger</h3>
+                    <ul id="transaction-list" class="transaction-list">
+                        <!-- Content auto-injected by JS -->
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Row 3: Extended Visual Matrix Section (Provides deep scrolling for your teacher) -->
+            <section class="visual-extensions-grid">
+                <!-- Mock Predictive Analytics Graph Card -->
+                <div class="glass-panel chart-panel interactive-element">
+                    <h3 class="panel-title"><i class="fa-solid fa-chart-area"></i> Predictive Cash-Flow Trajectory</h3>
+                    <div class="mock-chart-container">
+                        <div class="chart-bar vertical" style="--height: 45%;"><span>Mon</span></div>
+                        <div class="chart-bar vertical" style="--height: 75%;"><span>Tue</span></div>
+                        <div class="chart-bar vertical" style="--height: 30%;"><span>Wed</span></div>
+                        <div class="chart-bar vertical" style="--height: 90%;"><span>Thu</span></div>
+                        <div class="chart-bar vertical" style="--height: 60%;"><span>Fri</span></div>
+                        <div class="chart-bar vertical" style="--height: 85%;"><span>Sat</span></div>
+                        <div class="chart-bar vertical" style="--height: 100%;"><span>Sun</span></div>
+                    </div>
+                </div>
+
+                <!-- Budget Allocations Widget -->
+                <div class="glass-panel interactive-element">
+                    <h3 class="panel-title"><i class="fa-solid fa-pie-chart"></i> Target Allocation Thresholds</h3>
+                    <div class="allocation-stack">
+                        <div class="alloc-item">
+                            <div class="alloc-meta"><span>Technology & Projects</span><span
+                                    class="pink-accent">45%</span></div>
+                            <div class="alloc-bar-bg">
+                                <div class="alloc-bar-fill fill-pink" style="width: 45%;"></div>
+                            </div>
+                        </div>
+                        <div class="alloc-item">
+                            <div class="alloc-meta"><span>Lifestyle & Food</span><span class="blue-accent">30%</span>
+                            </div>
+                            <div class="alloc-bar-bg">
+                                <div class="alloc-bar-fill fill-blue" style="width: 30%;"></div>
+                            </div>
+                        </div>
+                        <div class="alloc-item">
+                            <div class="alloc-meta"><span>Investment Pools</span><span class="mixed-accent">25%</span>
+                            </div>
+                            <div class="alloc-bar-bg">
+                                <div class="alloc-bar-fill fill-mixed" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Row 4: Financial Milestones System -->
+            <section class="glass-panel interactive-element milestone-wrapper">
+                <h3 class="panel-title"><i class="fa-solid fa-medal"></i> Academic & Personal Saving Goals</h3>
+                <div class="milestones-row">
+                    <div class="milestone-pill checked"><i class="fa-solid fa-circle-check"></i> Prototype Frontend
+                        Complete</div>
+                    <div class="milestone-pill checked"><i class="fa-solid fa-circle-check"></i> Secure Local Storage
+                        Cache</div>
+                    <div class="milestone-pill"><i class="fa-solid fa-circle"></i> Connect Node.js REST APIs</div>
+                    <div class="milestone-pill"><i class="fa-solid fa-circle"></i> Complete AWS/Cloud Deployment</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Long-Press Toast Overlay -->
+    <div id="hold-toast" class="hold-toast">✨ Element Inspection Completed!</div>
+</body>
+
+</html>
